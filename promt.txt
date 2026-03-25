@@ -1,0 +1,3 @@
+Give me a one pager ATS friendly resume that showcases all my experiences, achievements and skillsets to land me a job interview at google. Write the Latex code to generate this resume.
+
+Give this resume to the Claude AI and also attach another resume which will act as a reference resume.
